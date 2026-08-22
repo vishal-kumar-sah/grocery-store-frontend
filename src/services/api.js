@@ -1,4 +1,4 @@
-const API_URL = 'http://localhost:8005/api';
+const API_URL = 'https://grocery-store-backend-production-58cf.up.railway.app/api';
 
 // Products
 export const getProducts = () =>
