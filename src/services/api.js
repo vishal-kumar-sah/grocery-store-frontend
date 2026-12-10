@@ -1,4 +1,4 @@
-const API_URL = 'https://grocery-store-backend-production-58cf.up.railway.app/api';
+const API_URL = 'https://grocery-store-backend-ivrg.onrender.com/api';
 
 // Products
 export const getProducts = () =>
